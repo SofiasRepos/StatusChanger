@@ -1,0 +1,172 @@
+{
+    "delaytest": {
+        "1": {
+            "status": "5",
+            "delay": 5
+        },
+        "2": {
+            "status": "10",
+            "delay": 10
+        },
+        "3": {
+            "status": "15",
+            "delay": 15
+        }
+    },
+    "quotes": {
+        "1": {
+            "status": "Jack of all trades, master of none",
+            "emojiname": "♠",
+            "delay": 4
+        },
+        "2": {
+            "status": "but oftentimes better than a master of one.",
+            "emojiname": "♠",
+            "delay": 3
+        }
+    },
+    "Ghost-Nelward": {
+        "1": {
+            "status": "Read my lips but don't you dare reply",
+            "delay": 3
+        },
+        "2": {
+            "status": "'Cause I am just a dinosaur",
+            "delay": 3
+        },
+        "3": {
+            "status": "Alive inside a screen",
+            "delay": 3
+        },
+        "4": {
+            "status": "Wring me out and hang me up to dry",
+            "delay": 3
+        },
+        "5": {
+            "status": "I don't believe in dinosaurs",
+            "delay": 3
+        },
+        "6": {
+            "status": "But I know ghosts are real",
+            "delay": 3
+        },
+        "7": {
+            "status": "There's a ghost in my home",
+            "delay": 3
+        },
+        "8": {
+            "status": "But it's better than being alone",
+            "delay": 3
+        },
+        "9": {
+            "status": "Reading read recipts with no replying",
+            "delay": 3
+        },
+        "10": {
+            "status": "Yes, my house is haunted",
+            "delay": 3
+        },
+        "11": {
+            "status": "That's the way I want it",
+            "delay": 3
+        },
+        "12": {
+            "status": "Read recipts with no replying",
+            "delay": 3
+        },
+        "13": {
+            "status": "",
+            "delay": 3
+        },
+        "14": {
+            "status": "Grab me by the ghost and suck my eyes",
+            "delay": 3
+        },
+        "15": {
+            "status": "I don't believe in animals",
+            "delay": 3
+        },
+        "16": {
+            "status": "Milk comes from the trees",
+            "delay": 3
+        },
+        "17": {
+            "status": "Is you beyond the spectre of the night?",
+            "delay": 3
+        },
+        "18": {
+            "status": "'Cause I am just an animal",
+            "delay": 3
+        },
+        "19": {
+            "status": "A strange anemone",
+            "delay": 3
+        },
+        "20": {
+            "status": "There's a ghost in my home",
+            "delay": 3
+        },
+        "21": {
+            "status": "But it's better than being alone",
+            "delay": 3
+        },
+        "22": {
+            "status": "Reading read recipts with no replying",
+            "delay": 3
+        },
+        "23": {
+            "status": "Yes, my house is haunted",
+            "delay": 3
+        },
+        "24": {
+            "status": "That's the way I want it",
+            "delay": 3
+        },
+        "25": {
+            "status": "Read recipts with no replying",
+            "delay": 3
+        },
+        "26": {
+            "status": "There's a ghost in my home",
+            "delay": 3
+        },
+        "27": {
+            "status": "But it's better than being alone",
+            "delay": 3
+        },
+        "28": {
+            "status": "When you don't light up my phone I'm crying",
+            "delay": 3
+        },
+        "29": {
+            "status": "Yes, my house is haunted",
+            "delay": 3
+        },
+        "30": {
+            "status": "That's the way I want it",
+            "delay": 3
+        },
+        "31": {
+            "status": "Read recipts with no replying",
+            "delay": 3
+        },
+        "32": {
+            "status": "Reading read recipts with no replying",
+            "delay": 3
+        },
+        "33": {
+            "status": "When you don't light up my phone I'm crying",
+            "delay": 3
+        },
+        "34": {
+            "status": "When you don't light up my phone",
+            "delay": 3
+        }
+    },
+    "24hourclock": {
+        "1": {
+            "status": "empty",
+            "delay": 99999
+        }
+    }
+}
